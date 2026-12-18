@@ -1,0 +1,11 @@
+{
+  "name": "mumble-ai-hub",
+  "private": true,
+  "scripts": {
+    "install:all": "npm --prefix web install && npm --prefix functions install",
+    "dev:web": "npm --prefix web run dev",
+    "dev:functions": "npm --prefix functions run dev",
+    "build": "npm --prefix functions run build && npm --prefix web run build",
+    "test": "npm --prefix web run test && npm --prefix functions run test"
+  }
+}
